@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Alpay Çalışır & Esra Nur Aydoğdu düğün davetiyesi — 13 Haziran 2026, Gözde Wedding Garden, İzmir" />
+  <title>Alpay & Esra Nur — Düğün Davetiyesi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <audio id="wedding-music" loop preload="auto">
+    <source src="https://upload.wikimedia.org/wikipedia/commons/8/82/Nocturne_in_E_flat_major%2C_Op._9_no._2.mp3" type="audio/mpeg" />
+  </audio>
+  <main class="page">
+    <header class="hero">
+      <p class="label">Birlikte mutluluğa</p>
+      <h1 class="names">
+        <span class="name">Alpay Çalışır</span>
+        <span class="ampersand">&</span>
+        <span class="name">Esra Nur Aydoğdu</span>
+      </h1>
+      <p class="invite">Sizleri düğünümüzde görmekten mutluluk duyarız.</p>
+    </header>
+
+    <section class="countdown" aria-label="Büyük güne kalan süre">
+      <div id="countdown-active">
+        <h2 class="countdown-title">Büyük güne kalan süre</h2>
+        <div class="countdown-grid" id="countdown" role="timer" aria-live="off">
+          <div class="countdown-unit">
+            <span class="countdown-value" data-unit="days">—</span>
+            <span class="countdown-label">Gün</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" data-unit="hours">—</span>
+            <span class="countdown-label">Saat</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" data-unit="minutes">—</span>
+            <span class="countdown-label">Dakika</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" data-unit="seconds">—</span>
+            <span class="countdown-label">Saniye</span>
+          </div>
+        </div>
+        <p class="countdown-tz">Türkiye saati (13 Haziran 2026, 19.00)</p>
+      </div>
+      <p class="countdown-done" id="countdown-done" hidden>Bu özel gün geldi — sizleri aramızda görmek için sabırsızlanıyoruz.</p>
+    </section>
+
+    <section class="details" aria-label="Etkinlik bilgileri">
+      <div class="card">
+        <h2>Tarih &amp; saat</h2>
+        <p class="highlight">13 Haziran 2026</p>
+        <p class="sub">Cumartesi — saat 19.00</p>
+      </div>
+      <div class="card">
+        <h2>Mekân</h2>
+        <p class="highlight">Gözde Wedding Garden</p>
+        <p class="sub">İnciraltı, İzmir</p>
+        <a class="map-link" href="https://www.google.com/maps/search/Gözde+Wedding+Garden+İnciraltı+İzmir" target="_blank" rel="noopener noreferrer">Haritada aç</a>
+      </div>
+      <div class="card">
+        <h2>İletişim</h2>
+        <p class="sub contact-hint">Sorularınız için bize ulaşabilirsiniz.</p>
+        <a class="map-link phone-link" href="tel:+905548388368">0554 838 83 68</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="closing">Sevgiyle</p>
+      <p class="signature">Alpay &amp; Esra Nur</p>
+      <p class="music-credit">
+        Arka plan müziği: Chopin — <i>Nocturne</i> Op. 9 No. 2 (Frank Levy; kamu malı kayıt,
+        <a href="https://commons.wikimedia.org/wiki/File:Nocturne_in_E_flat_major,_Op._9_no._2.mp3" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>).
+      </p>
+    </footer>
+  </main>
+
+  <div class="music-bar">
+    <button type="button" id="music-toggle" class="music-toggle" aria-pressed="false" aria-label="Müziği başlat">
+      <span class="music-toggle__icons" aria-hidden="true">
+        <svg class="music-toggle__svg music-toggle__svg--play" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M8 5v14l11-7z" />
+        </svg>
+        <svg class="music-toggle__svg music-toggle__svg--pause" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+        </svg>
+      </span>
+      <span class="music-toggle__label">Müzik</span>
+    </button>
+  </div>
+
+  <script src="countdown.js" defer></script>
+  <script src="music.js" defer></script>
+</body>
+</html>
